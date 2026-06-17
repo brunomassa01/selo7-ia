@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Selo7 IA — agentes de IA que operam por você, com o método Selo7 embutido. Comece pelo Agente de Conteúdo. Sem equipe, sem hype.">
+<title>Selo7 IA — Agentes de IA que operam por você</title>
+<style>
+  :root{
+    --bg:#0a0a0a; --bg2:#111; --fg:#f4f4f4; --muted:#9a9a9a;
+    --lime:#c8ff00; --line:#222; --card:#141414;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  a{color:inherit;text-decoration:none}
+  .btn{display:inline-block;background:var(--lime);color:#000;font-weight:700;padding:14px 28px;border-radius:8px;transition:transform .15s,box-shadow .15s;border:none;cursor:pointer;font-size:16px}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(200,255,0,.25)}
+  .btn-ghost{background:transparent;border:1px solid var(--line);color:var(--fg);font-weight:600}
+  .tag{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--lime);border:1px solid var(--line);padding:6px 14px;border-radius:99px;margin-bottom:24px}
+  header{position:sticky;top:0;background:rgba(10,10,10,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1080px;margin:0 auto}
+  .logo{font-weight:800;font-size:20px}.logo span{color:var(--lime)}
+  section{padding:80px 0;border-bottom:1px solid var(--line)}
+  h1{font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.02em;margin-bottom:24px}
+  h1 .hl{color:var(--lime)}
+  .sub{font-size:clamp(17px,2.2vw,21px);color:var(--muted);max-width:620px;margin-bottom:36px}
+  h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.01em;margin-bottom:16px}
+  .lead{color:var(--muted);max-width:620px;margin-bottom:40px}
+  .hero{padding:90px 0 80px;background:radial-gradient(ellipse at 70% 30%,rgba(200,255,0,.08),transparent 60%)}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .grid{display:grid;gap:20px}
+  .g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px}
+  .card h3{font-size:20px;margin-bottom:10px}.card p{color:var(--muted);font-size:15px}
+  .card.feat{border-color:rgba(200,255,0,.35)}
+  .step{display:flex;gap:16px;align-items:flex-start;margin-bottom:22px}
+  .num{flex:0 0 36px;height:36px;border-radius:50%;background:var(--lime);color:#000;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .price{display:flex;flex-direction:column}
+  .price .val{font-size:30px;font-weight:800;color:var(--lime)}
+  .price .per{font-size:14px;color:var(--muted)}
+  ul.check{list-style:none;margin-top:14px}
+  ul.check li{padding-left:24px;position:relative;font-size:15px;color:var(--muted);margin-bottom:8px}
+  ul.check li::before{content:"✦";position:absolute;left:0;color:var(--lime)}
+  .quote{font-size:clamp(20px,3vw,28px);font-weight:600;max-width:760px}
+  .quote .by{display:block;font-size:15px;color:var(--muted);font-weight:400;margin-top:12px}
+  form{display:flex;flex-direction:column;gap:12px;max-width:440px}
+  input,select{background:var(--bg2);border:1px solid var(--line);color:var(--fg);padding:14px;border-radius:8px;font-size:15px}
+  .fine{font-size:13px;color:var(--muted);margin-top:14px}
+  footer{padding:40px 0;color:var(--muted);font-size:14px;text-align:center}
+  .badge{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:4px 10px;border-radius:99px;margin-right:8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">Selo7<span>·IA</span></div>
+    <div>
+      <a href="#planos" class="badge" style="border:none">Planos</a>
+      <a href="#cadastro" class="btn" style="padding:10px 20px;font-size:14px">Começar grátis</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">Studio de Agentes de IA · São Paulo</span>
+    <h1>Agentes de IA que <span class="hl">operam por você</span>.</h1>
+    <p class="sub">Comece pelo <strong>Agente de Conteúdo</strong>: ele planeja e produz sua presença na voz da sua marca. E o <strong>método Selo7 vem embutido</strong> — orientando você automaticamente. Sem equipe, sem hype.</p>
+    <div class="cta-row">
+      <a href="#cadastro" class="btn">Começar grátis</a>
+      <a href="#como" class="btn btn-ghost">Ver como funciona</a>
+    </div>
+    <p class="fine">Diagnóstico gratuito com o Mapa da Narrativa · 7 dias de teste · sem cartão para começar</p>
+  </div>
+</section>
+
+<!-- PROVA -->
+<section>
+  <div class="wrap">
+    <p class="quote">"Se não vira receita, não é marketing, é decoração."
+      <span class="by">— filosofia Selo7. A IA é só o como: mais rápido, mais barato, mensurável.</span></p>
+    <div style="margin-top:28px">
+      <span class="badge">Método INK (Mapa da Narrativa)</span>
+      <span class="badge">"Marketing na Era da IA"</span>
+      <span class="badge">Método, sem hype</span>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como">
+  <div class="wrap">
+    <h2>Você ativa. Os agentes operam. O método orienta.</h2>
+    <p class="lead">Tudo automático — nenhuma pessoa operando sua conta.</p>
+    <div class="grid g2">
+      <div>
+        <div class="step"><div class="num">1</div><div><strong>Diagnóstico</strong><br><span style="color:var(--muted)">Em minutos, o Mapa da Narrativa mede onde sua marca está.</span></div></div>
+        <div class="step"><div class="num">2</div><div><strong>Configuração guiada</strong><br><span style="color:var(--muted)">Um onboarding automático aprende sua voz, suas metas e suas regras.</span></div></div>
+      </div>
+      <div>
+        <div class="step"><div class="num">3</div><div><strong>Operação</strong><br><span style="color:var(--muted)">O Agente de Conteúdo produz; o Copiloto de Método te orienta sozinho.</span></div></div>
+        <div class="step"><div class="num">4</div><div><strong>Medição</strong><br><span style="color:var(--muted)">Você acompanha KPIs em tempo real e aprova com um clique.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENTES -->
+<section>
+  <div class="wrap">
+    <h2>O que entra no MVP</h2>
+    <div class="grid g2" style="margin-top:24px">
+      <div class="card feat">
+        <h3>📝 Agente de Conteúdo</h3>
+        <p>Gera calendário editorial e peças na voz da sua marca, prontas para sua aprovação. Presença consistente sem você escrever do zero.</p>
+        <ul class="check"><li>Calendário por período</li><li>Posts e variações por canal</li><li>Curadoria final sua, com um clique</li></ul>
+      </div>
+      <div class="card feat">
+        <h3>⭐ Copiloto de Método</h3>
+        <p>O método Selo7 automatizado: lê seus KPIs, aponta o que ajustar e diz o próximo passo. É o que faz a IA virar resultado — sem consultor.</p>
+        <ul class="check"><li>Diagnóstico INK automático</li><li>"Próximo passo recomendado"</li><li>Ajustes sugeridos nos agentes</li></ul>
+      </div>
+    </div>
+    <p class="fine">SDR, Atendimento, Pesquisa e Relatórios entram nos próximos planos.</p>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section id="planos">
+  <div class="wrap">
+    <h2>Comece grátis. Cresça por automação.</h2>
+    <p class="lead">Preços de lançamento — podem ajustar conforme o uso. Sem fidelidade.</p>
+    <div class="grid g3">
+      <div class="card">
+        <h3>Trial</h3>
+        <div class="price"><span class="val">R$ 0</span><span class="per">7 dias</span></div>
+        <ul class="check"><li>Agente de Conteúdo</li><li>Diagnóstico INK</li><li>Ajuda por IA no produto</li></ul>
+        <a href="#cadastro" class="btn btn-ghost" style="margin-top:20px;display:block;text-align:center">Testar</a>
+      </div>
+      <div class="card feat">
+        <h3>Crescimento ★</h3>
+        <div class="price"><span class="val">R$ 297–497</span><span class="per">por mês (lançamento)</span></div>
+        <ul class="check"><li>Agente de Conteúdo</li><li><strong>Copiloto de Método ligado</strong></li><li>Orientação automática contínua</li></ul>
+        <a href="#cadastro" class="btn" style="margin-top:20px;display:block;text-align:center">Assinar</a>
+      </div>
+      <div class="card">
+        <h3>Completo</h3>
+        <div class="price"><span class="val">R$ 697–1.197</span><span class="per">por mês (em breve)</span></div>
+        <ul class="check"><li>Todos os agentes</li><li>Copiloto no nível máximo</li><li>Maior franquia de uso</li></ul>
+        <a href="#cadastro" class="btn btn-ghost" style="margin-top:20px;display:block;text-align:center">Entrar na lista</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CADASTRO -->
+<section id="cadastro">
+  <div class="wrap">
+    <h2>Comece agora</h2>
+    <p class="lead">Deixe seus dados e ative seu diagnóstico + teste do Agente de Conteúdo.</p>
+    <form onsubmit="return enviar(event)">
+      <input id="nome" placeholder="Seu nome" required>
+      <input id="email" type="email" placeholder="Seu melhor e-mail" required>
+      <input id="empresa" placeholder="Sua empresa / negócio">
+      <select id="plano">
+        <option value="Trial">Quero testar grátis (Trial)</option>
+        <option value="Crescimento">Quero o plano Crescimento (com Copiloto)</option>
+        <option value="Completo">Avise quando o Completo abrir</option>
+      </select>
+      <button class="btn" type="submit">Começar grátis →</button>
+    </form>
+    <p class="fine" id="msg"></p>
+    <p class="fine">⚙️ Nota técnica: este formulário hoje abre o WhatsApp/e-mail da Selo7. O cadastro automático com pagamento recorrente é ativado quando a plataforma de cobrança for plugada (ver checklist do MVP).</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © 2026 Selo7 IA · um negócio da Selo7 Comunicação e Marketing ·
+    <a href="https://selo7.com.br" style="color:var(--lime)">selo7.com.br</a> ·
+    contatosite@selo7.com.br
+  </div>
+</footer>
+
+<script>
+  // Captura simples: monta mensagem de WhatsApp (igual ao fluxo do site atual).
+  // TROCAR o número abaixo pelo WhatsApp oficial da Selo7.
+  var WHATS = "5511981655857";
+  function enviar(e){
+    e.preventDefault();
+    var nome=document.getElementById('nome').value;
+    var email=document.getElementById('email').value;
+    var empresa=document.getElementById('empresa').value;
+    var plano=document.getElementById('plano').value;
+    var texto="Olá! Quero começar na Selo7 IA.%0A%0A*Nome:* "+nome+"%0A*E-mail:* "+email+"%0A*Empresa:* "+(empresa||'-')+"%0A*Plano:* "+plano;
+    window.open("https://wa.me/"+WHATS+"?text="+texto,"_blank");
+    document.getElementById('msg').textContent="✦ Tudo certo! Abrimos o WhatsApp para finalizar seu acesso.";
+    return false;
+  }
+</script>
+</body>
+</html>
